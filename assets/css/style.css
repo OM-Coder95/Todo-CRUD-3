@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5f6fa;
+}
+
+.container {
+    padding-top: 40px;
+}
+
+
+h1 {
+    margin-bottom: 40px;
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Form Card */
+
+.card {
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.form-control {
+    height: 45px;
+}
+
+.btn {
+    height: 45px;
+}
+
+
+/* Todo List */
+
+#todoList {
+    min-height: 100px;
+}
+
+.list-group-item {
+    margin-bottom: 12px;
+    border: none;
+    border-radius: 8px;
+    padding: 18px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+.list-group-item h5 {
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.list-group-item p {
+    margin-bottom: 0;
+    color: #777;
+}
+
+/* Icons */
+
+.todo-actions {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.todo-actions i {
+    cursor: pointer;
+}
+
+.todo-actions i:hover {
+    opacity: 0.7;
+}
